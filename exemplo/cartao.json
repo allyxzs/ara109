@@ -1,0 +1,9 @@
+{
+  "padding": 28,
+  "raio": 24,
+  "corFundo": "#3b0764",
+  "corTexto": "#faf5ff",
+  "larguraMax": 520,
+  "sombra": 3,
+  "gap": 20
+}
